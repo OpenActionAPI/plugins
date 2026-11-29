@@ -71,6 +71,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.cptsoviet.appbadges": {
+		"name": "App Badges",
+		"author": "cptsoviet",
+		"repository": "https://github.com/cptsoviet/opendeck-appbadges",
+		"description": "App launcher keys that follow your icon theme and show unread-count badges",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.sfgrimes.corsaircontrol": {
 		"name": "Fan Profile Control",
 		"author": "sfgrimes",
