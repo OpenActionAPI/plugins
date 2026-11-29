@@ -71,6 +71,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.cptsoviet.audioswitch": {
+		"name": "Audio Switcher",
+		"author": "cptsoviet",
+		"repository": "https://github.com/cptsoviet/opendeck-audioswitch",
+		"description": "Switch audio output/input devices from a key: press to mute, hold to cycle through your device list",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.sfgrimes.corsaircontrol": {
 		"name": "Fan Profile Control",
 		"author": "sfgrimes",
