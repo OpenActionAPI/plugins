@@ -101,6 +101,15 @@
 			"ai_assisted": true
 		}
 	},
+	"com.emilsvaldmanis.quotadeck": {
+		"name": "QuotaDeck",
+		"author": "Emil Valdmanis",
+		"repository": "https://github.com/EmilsValdmanis/quotadeck",
+		"description": "Track coding assistant quotas and reset times on Stream Deck keys with OpenDeck on Linux x86_64.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"xyz.enfalion.twitchviewer": {
 		"name": "Twitch Viewer Deck",
 		"author": "Enfalion",
