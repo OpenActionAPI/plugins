@@ -92,6 +92,15 @@
 			"ai_assisted": true
 		}
 	},
+	"com.elvenbless.opencodestatus": {
+		"name": "OpenCode Status",
+		"author": "ElvenBless",
+		"repository": "https://github.com/ElvenBless/opendeck-opencode-status",
+		"description": "An OpenAction plugin for OpenDeck that shows OpenCode status on a key",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.emaspa.openxlr": {
 		"name": "OpenXLR",
 		"author": "Emanuele Sparvoli",
