@@ -119,6 +119,12 @@
 			"ai_assisted": true
 		}
 	},
+	"com.frostycoolslug.sd-sampler": {
+		"name": "StreamDeck Sampler",
+		"author": "Craig McLure",
+		"repository": "https://github.com/FrostyCoolSlug/sd-sampler",
+		"description": "A GoXLR Style Sampler for the Stream Deck"
+	},
 	"com.gdwhisper.tikclock": {
 		"name": "TikClock",
 		"author": "GDWhisper",
