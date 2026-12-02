@@ -823,6 +823,12 @@
 		"repository": "https://github.com/frontpage-ev/streamdeck-stemplayer-plugin",
 		"description": null
 	},
+	"com.frostycoolslug.sd-sampler": {
+                "name": "StreamDeck Sampler",
+                "author": "Craig McLure",
+                "repository": "https://github.com/frostycoolslug/sd-sampler",
+                "description": "A GoXLR Style Sampler for the Stream Deck"
+	},
 	"com.ftt.apimonkey": {
 		"name": "API Monkey",
 		"author": "FT-T",
