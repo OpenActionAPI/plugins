@@ -215,6 +215,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.mspiechowicz.ytmusicpwa": {
+		"name": "YouTubeMusicPWA",
+		"author": "frogius",
+		"repository": "https://github.com/MSpiechowicz/opendeck-youtube-music-pwa",
+		"description": "Control the YouTube Music app (PWA): play/pause with a saved playlist, previous, next, playlists, and one-click install",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"systems.garcia.countdown": {
 		"name": "Countdown",
 		"author": "NyleGarcia",
