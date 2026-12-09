@@ -215,6 +215,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.mspiechowicz.applauncher": {
+		"name": "AppLauncher",
+		"author": "frogius",
+		"repository": "https://github.com/MSpiechowicz/opendeck-app-launcher",
+		"description": "Launch installed apps and Steam games with sharp icons: theme SVG or largest PNG, Steam library art, border in the app's colour",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"systems.garcia.countdown": {
 		"name": "Countdown",
 		"author": "NyleGarcia",
