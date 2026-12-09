@@ -215,6 +215,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.mspiechowicz.systemmonitor": {
+		"name": "SystemMonitor",
+		"author": "frogius",
+		"repository": "https://github.com/MSpiechowicz/opendeck-system-monitor",
+		"description": "Live CPU, RAM and GPU usage and temperatures on OpenDeck keys (Linux, zero dependencies)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"systems.garcia.countdown": {
 		"name": "Countdown",
 		"author": "NyleGarcia",
