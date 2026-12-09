@@ -215,6 +215,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.mspiechowicz.waterreminder": {
+		"name": "WaterReminder",
+		"author": "frogius",
+		"repository": "https://github.com/MSpiechowicz/opendeck-water-reminder",
+		"description": "Animated water-drinking reminder for OpenDeck: a glass slowly drains and pulses DRINK! when it is time to drink",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"systems.garcia.countdown": {
 		"name": "Countdown",
 		"author": "NyleGarcia",
