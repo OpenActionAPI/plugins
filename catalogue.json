@@ -216,7 +216,7 @@
 		}
 	},
 	"io.github.mspiechowicz.systemmonitor": {
-		"name": "SystemMonitor",
+		"name": "System Monitor",
 		"author": "frogius",
 		"repository": "https://github.com/MSpiechowicz/opendeck-system-monitor",
 		"description": "Live CPU, RAM and GPU usage and temperatures on OpenDeck keys (Linux, zero dependencies)",
