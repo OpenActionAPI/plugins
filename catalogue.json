@@ -215,10 +215,10 @@
 			"ai_assisted": true
 		}
 	},
-	"io.github.mspiechowicz.waterreminder": {
-		"name": "WaterReminder",
+	"io.github.mspiechowicz.bodyhydration": {
+		"name": "Body Hydration",
 		"author": "frogius",
-		"repository": "https://github.com/MSpiechowicz/opendeck-water-reminder",
+		"repository": "https://github.com/MSpiechowicz/opendeck-body-hydration",
 		"description": "Animated water-drinking reminder for OpenDeck: a glass slowly drains and pulses DRINK! when it is time to drink",
 		"flags": {
 			"ai_assisted": true
