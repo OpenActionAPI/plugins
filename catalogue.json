@@ -216,7 +216,7 @@
 		}
 	},
 	"io.github.mspiechowicz.countdowntimer": {
-		"name": "CountdownTimer",
+		"name": "Countdown Timer",
 		"author": "frogius",
 		"repository": "https://github.com/MSpiechowicz/opendeck-countdown-timer",
 		"description": "Animated countdown timer for OpenDeck: press to start or pause, hold to reset, four looks per key (ring, hourglass, liquid, border)",
