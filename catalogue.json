@@ -53,6 +53,15 @@
 		"repository": "https://github.com/babs/opendeck-plugins-rotary-command",
 		"description": "Run custom shell commands on rotary encoder actions (CW, CCW, press, long press)"
 	},
+	"io.github.bud1776.macro": {
+		"name": "Macro",
+		"author": "bud1776",
+		"repository": "https://github.com/bud1776/opendeck-macro",
+		"description": "Keyboard and mouse macros for OpenDeck, built from a step list instead of code (Linux)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.cadufpolis.monitor-brightness": {
 		"name": "Linux Monitor Brightness",
 		"author": "cadufpolis",
