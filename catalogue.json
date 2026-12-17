@@ -53,6 +53,15 @@
 		"repository": "https://github.com/babs/opendeck-plugins-rotary-command",
 		"description": "Run custom shell commands on rotary encoder actions (CW, CCW, press, long press)"
 	},
+	"com.linuxcitizen.starcitizen": {
+		"name": "Linux Citizen",
+		"author": "Boomer42",
+		"repository": "https://github.com/Boomer42/linux-citizen-plugin",
+		"description": "A Star Citizen cockpit plugin for OpenDeck on Linux featuring synced in-game keybinds, a ready-to-fly multi-page starter profile, macros, live PC stats, app volume dials, and a one-press game launcher.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.cadufpolis.monitor-brightness": {
 		"name": "Linux Monitor Brightness",
 		"author": "cadufpolis",
