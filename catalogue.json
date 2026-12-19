@@ -260,6 +260,15 @@
 			"ai_assisted": true
 		}
 	},
+	"fr.jourdois.strongswan": {
+		"name": "strongSwan VPN",
+		"author": "Stephane Jourdois",
+		"repository": "https://github.com/sjourdois/opendeck-strongswan",
+		"description": "Native Rust strongSwan VPN control plugin for OpenDeck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.t01ik.macoscontrols": {
 		"name": "macOS Controls",
 		"author": "Anatoliy Shulika",
