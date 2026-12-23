@@ -269,6 +269,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.tehfred.focusedvolume": {
+		"name": "KDE Focused App Volume",
+		"author": "tehFred",
+		"repository": "https://github.com/tehFred/opendeck-focused-volume",
+		"description": "KDE Focused App Volume for OpenDeck - control the PipeWire volume of the currently focused application",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"at.terrorwolf.helldivers2": {
 		"name": "Helldivers2",
 		"author": "Terrorwolf",
