@@ -62,7 +62,7 @@
 			"ai_assisted": true
 		}
 	},
-	"com.captaincooklp.steamvolume": {
+	"io.github.captaincooklp.gamefader": {
 		"name": "GameFader",
 		"author": "CaptainCookLP",
 		"repository": "https://github.com/CaptainCookLP/opendeck-gamefader",
