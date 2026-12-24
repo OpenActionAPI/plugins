@@ -62,7 +62,7 @@
 			"ai_assisted": true
 		}
 	},
-	"com.captaincooklp.blbattery": {
+	"io.github.captaincooklp.juicebox": {
 		"name": "JuiceBox",
 		"author": "CaptainCookLP",
 		"repository": "https://github.com/CaptainCookLP/opendeck-juicebox",
