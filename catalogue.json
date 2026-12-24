@@ -326,7 +326,7 @@
 		"repository": "https://github.com/ambiso/opendeck-akp05",
 		"description": "An unofficial OpenDeck plugin for Ajazz Akp05 / Mirabox N4-family devices"
 	},
-	"dev.virtualopendeck": {
+	"io.github.captaincooklp.ghostdeck": {
 		"name": "GhostDeck",
 		"author": "CaptainCookLP",
 		"repository": "https://github.com/CaptainCookLP/opendeck-ghostdeck",
