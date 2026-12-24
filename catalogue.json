@@ -62,7 +62,7 @@
 			"ai_assisted": true
 		}
 	},
-	"com.captaincooklp.essentials": {
+	"io.github.captaincooklp.swissdeck": {
 		"name": "SwissDeck",
 		"author": "CaptainCookLP",
 		"repository": "https://github.com/CaptainCookLP/opendeck-swissdeck",
