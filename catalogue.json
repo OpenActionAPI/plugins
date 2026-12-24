@@ -62,7 +62,7 @@
 			"ai_assisted": true
 		}
 	},
-	"com.captaincooklp.voicedial": {
+	"io.github.captaincooklp.voicedial": {
 		"name": "VoiceDial",
 		"author": "CaptainCookLP",
 		"repository": "https://github.com/CaptainCookLP/opendeck-voicedial",
