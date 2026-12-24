@@ -326,6 +326,15 @@
 		"repository": "https://github.com/ambiso/opendeck-akp05",
 		"description": "An unofficial OpenDeck plugin for Ajazz Akp05 / Mirabox N4-family devices"
 	},
+	"dev.virtualopendeck": {
+		"name": "GhostDeck",
+		"author": "CaptainCookLP",
+		"repository": "https://github.com/CaptainCookLP/opendeck-ghostdeck",
+		"description": "Virtual Ajazz AKP03, AKP05 and AKP153 controllers in the browser (Windows, Linux, macOS)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.coreparadox.opendeck.magtran-m3": {
 		"name": "MagTran M3",
 		"author": "CoreParadox",
