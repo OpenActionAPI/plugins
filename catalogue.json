@@ -62,6 +62,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.captaincooklp.swissdeck": {
+		"name": "SwissDeck",
+		"author": "CaptainCookLP",
+		"repository": "https://github.com/CaptainCookLP/opendeck-swissdeck",
+		"description": "Media player, volume, microphone, open/close and screenshot (Windows)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"io.github.cdcxd.herdr": {
 		"name": "herdr agent status",
 		"author": "cdcxd",
