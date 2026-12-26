@@ -188,6 +188,15 @@
 		"repository": "https://github.com/mdvictor/opendeck-volume-controller",
 		"description": "A per-application volume control plugin for the Stream Deck using OpenDeck on Linux."
 	},
+	"com.korvex.audioconsole": {
+		"name": "KORVEX Audio Console",
+		"author": "mikicolmena",
+		"repository": "https://github.com/mikicolmena/KORVEX-Audio-Console",
+		"description": "PipeWire audio mixer for Linux with per-app channels and mic effects, plus an OpenDeck / Stream Deck plugin to control volume, mute and more from dials and keys.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"io.github.millenniumambiguity.warthunder": {
 		"name": "War Thunder Telemetry",
 		"author": "millennIumAMbiguity",
