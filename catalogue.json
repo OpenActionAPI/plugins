@@ -260,6 +260,15 @@
 			"ai_assisted": true
 		}
 	},
+	"com.grades.reviews": {
+		"name": "Grades.com Reviews",
+		"author": "Grades.com",
+		"repository": "https://github.com/smart-sites/opendeck-grades-reviews",
+		"description": "OpenDeck plugin that shows a business's Grades.com star rating and reviews that need a reply on a key.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.t01ik.macoscontrols": {
 		"name": "macOS Controls",
 		"author": "Anatoliy Shulika",
