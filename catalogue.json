@@ -357,7 +357,7 @@
 		"name": "Ulanzi D200X / D200H",
 		"author": "kastro5",
 		"repository": "https://github.com/kastro5/opendeck-ulanzi-d200",
-		"description": "OpenDeck device plugin for the Ulanzi D200X and D200H stream controllers, on Windows and Linux",
+		"description": "OpenDeck device plugin for the Ulanzi D200X and D200H stream controllers, on Windows, Linux and macOS",
 		"flags": {
 			"ai_assisted": true
 		}
