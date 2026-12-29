@@ -404,6 +404,15 @@
 		"repository": "https://github.com/pomeo/opendeck-mirabox-n1",
 		"description": "An unofficial OpenDeck plugin for the Mirabox N1"
 	},
+	"com.github.qsig-a.opendeck-n4pro": {
+		"name": "VSD Inside N4 Pro",
+		"author": "qsig-a, based on opendeck-akp05 by ambiso and contributors",
+		"repository": "https://github.com/qsig-a/opendeck-n4pro",
+		"description": "A plugin for OpenDeck to support the VSD N4 Pro",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.5e.hwinfo-reader": {
 		"name": "HWiNFO Reader",
 		"author": "5e",
