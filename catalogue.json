@@ -161,8 +161,8 @@
 			"ai_assisted": true
 		}
 	},
-	"gg.inferna.firebot": {
-		"name": "Firebot",
+	"io.github.inferna.firebot-opendeck": {
+		"name": "Firebot-OpenDeck",
 		"author": "Inferna",
 		"repository": "https://github.com/1nf3rna/firebot-opendeck/",
 		"description": "OpenDeck plugin to interact with Firebot",
