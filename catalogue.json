@@ -197,6 +197,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.mokatai.infobar": {
+		"name": "Neo Infobar",
+		"author": "Mokatai",
+		"repository": "https://github.com/mokataiofficial/neo-infobar",
+		"description": "An OpenAction plugin for showing your own text or picture on the Stream Deck Neo's infobar",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.mroneleg.kdeconnect": {
 		"name": "KDE Connect",
 		"author": "Mr. One Leg",
