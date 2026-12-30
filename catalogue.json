@@ -161,6 +161,15 @@
 			"ai_assisted": true
 		}
 	},
+	"io.github.inferna.firebot-opendeck": {
+		"name": "Firebot-OpenDeck",
+		"author": "Inferna",
+		"repository": "https://github.com/1nf3rna/firebot-opendeck/",
+		"description": "OpenDeck plugin to interact with Firebot",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.kahikara.opendeck-redline": {
 		"name": "Redline Monitor",
 		"author": "Ming",
